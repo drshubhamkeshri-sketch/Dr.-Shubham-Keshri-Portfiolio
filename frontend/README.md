@@ -14,6 +14,9 @@ Ensure your latest changes are committed and pushed to GitHub.
 2. Select your repository: `Dr.-Shubham-Keshri-Portfiolio`.
 3. In the configuration screen:
    - **Root Directory**: Click "Edit" and choose `frontend`.
+
+
+   
    - **Framework Preset**: `Other` (Static HTML).
    - **Build Command**: Leave blank or `echo "build ok"`
    - **Output Directory**: Leave blank (current directory).
