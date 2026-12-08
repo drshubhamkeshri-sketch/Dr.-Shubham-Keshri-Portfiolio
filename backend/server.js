@@ -11,7 +11,7 @@ const healthRoutes = require('./routes/health');
 const profileRoutes = require('./routes/profile');
 const { router: mediaRoutes, handleUpload, upload } = require('./routes/media');
 const contactRoutes = require('./routes/contact');
-const adminRoutes = require('./routes/admin');
+const { router: adminRoutes, requireAdmin } = require('./routes/admin');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -54,7 +54,8 @@ app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 // Connect to MongoDB Atlas
 connectDB();
 
-// API Routes
+// API Routes (requireAdmin gates every non-public /api call)
+app.use('/api', requireAdmin);
 app.use('/api/health', healthRoutes);
 app.use('/api/profile', profileRoutes);
 app.use('/api/media', mediaRoutes);
@@ -69,7 +70,7 @@ app.get('/', (req, res) => {
     service: 'Dr. Shubham Keshri — Executive REST API Server',
     version: '1.0.0',
     status: 'online',
-    frontendUrl: process.env.CLIENT_URL || 'https://drshubhamkeshri.vercel.app',
+    frontendUrl: process.env.CLIENT_URL || 'https://www.shubhamkeshri.com',
     database: 'MongoDB Atlas',
     mediaStorage: 'Cloudinary CDN',
     endpoints: {
@@ -89,7 +90,7 @@ app.use((req, res) => {
   res.status(404).json({
     success: false,
     error: 'Endpoint not found on Executive API Server',
-    frontendApp: process.env.CLIENT_URL || 'https://drshubhamkeshri.vercel.app',
+    frontendApp: process.env.CLIENT_URL || 'https://www.shubhamkeshri.com',
     healthCheck: '/api/health'
   });
 });

@@ -29,13 +29,13 @@ Production Express REST API server with **MongoDB Atlas** database persistence, 
 | :--- | :--- | :--- |
 | `NODE_ENV` | `production` | Production mode |
 | `PORT` | `10000` | Render assigns port automatically |
-| `MONGODB_URI` | `mongodb+srv://drshubhamkeshri_db_user:zLG1ROOXASUgglXT@cluster0.pwrupsh.mongodb.net/shubham_keshri_portfolio?retryWrites=true&w=majority&appName=Cluster0` | Cloud MongoDB cluster |
+| `MONGODB_URI` | `mongodb+srv://<db_user>:<db_password>@cluster0.pwrupsh.mongodb.net/shubham_keshri_portfolio?retryWrites=true&w=majority&appName=Cluster0` | Cloud MongoDB cluster |
 | `CLOUDINARY_CLOUD_NAME` | `jzmuwtrf` | Cloudinary Cloud Name |
-| `CLOUDINARY_API_KEY` | `789451557362313` | Cloudinary API Key |
-| `CLOUDINARY_API_SECRET` | `Jn5ZxBfJp6pkOe7nzxCNtEOSaTk` | Cloudinary API Secret |
-| `CLOUDINARY_URL` | `cloudinary://789451557362313:Jn5ZxBfJp6pkOe7nzxCNtEOSaTk@jzmuwtrf` | Full Cloudinary URL |
+| `CLOUDINARY_API_KEY` | `<cloudinary_api_key>` | Cloudinary API Key |
+| `CLOUDINARY_API_SECRET` | `<cloudinary_api_secret>` | Cloudinary API Secret |
+| `CLOUDINARY_URL` | `cloudinary://<cloudinary_api_key>:<cloudinary_api_secret>@jzmuwtrf` | Full Cloudinary URL |
 | `CORS_ORIGIN` | `*` | Or specify your Vercel URL e.g. `https://your-portfolio.vercel.app` |
-| `ADMIN_PASSKEY` | `keshri2026` | Security key for Executive Command Desk |
+| `ADMIN_PASSKEY` | `<choose-a-strong-passkey>` | Security key for Executive Command Desk |
 
 5. Click **Create Web Service**. Your live backend URL will be:
    `https://dr-shubham-keshri-portfolio-backend.onrender.com`

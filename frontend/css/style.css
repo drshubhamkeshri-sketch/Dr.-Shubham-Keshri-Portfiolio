@@ -2436,39 +2436,88 @@ footer .footer-content {
   font-weight: 600;
 }
 
-.portal-modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(6, 8, 13, 0.88);
-  backdrop-filter: blur(12px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  z-index: 99999;
-  padding: 24px;
-}
-
-.portal-modal.active {
+/* Social links (contact card + footer) */
+.social-links {
+  list-style: none;
   display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 6px 0 0;
+  padding: 0;
 }
 
-.portal-modal-card {
-  background: var(--bg-modal);
+.contact-meta-row .social-links a,
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 14px;
   border: 1px solid var(--border-specular);
-  border-radius: 18px;
-  padding: 36px;
-  max-width: 580px;
-  width: 100%;
-  box-shadow: var(--card-shadow);
+  border-radius: 999px;
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+}
+
+.social-links-compact a {
+  min-height: 40px;
+  min-width: 40px;
+  padding: 0;
+  justify-content: center;
+}
+
+.social-links-compact span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* About / FAQ */
+.faq-list {
+  display: grid;
+  gap: 12px;
+  max-width: 900px;
+}
+
+.faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 18px 22px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
   color: var(--text-primary);
 }
 
-.portal-modal-card h3, .portal-modal-card h4 {
-  color: var(--text-primary);
+.faq-item p {
+  margin-top: 12px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.7;
 }
 
-.portal-modal-card button#portal-close {
-  color: var(--text-primary);
+.faq-item a {
+  color: var(--gold-primary);
+}
+
+@media (max-width: 640px) {
+  .faq-item { padding: 14px 16px; }
+  .faq-item summary { font-size: 16px; }
 }
 
 /* Scroll Animation */

@@ -113,15 +113,15 @@ graph TD
    - **Plan**: `Free`
 5. Under **Environment Variables**, add:
    - `NODE_ENV`: `production`
-   - `MONGODB_URI`: `mongodb+srv://drshubhamkeshri_db_user:zLG1ROOXASUgglXT@cluster0.pwrupsh.mongodb.net/shubham_keshri_portfolio?retryWrites=true&w=majority&appName=Cluster0`
+   - `MONGODB_URI`: `mongodb+srv://<db_user>:<db_password>@cluster0.pwrupsh.mongodb.net/shubham_keshri_portfolio?retryWrites=true&w=majority&appName=Cluster0`
    - `CLOUDINARY_CLOUD_NAME`: `jzmuwtrf`
-   - `CLOUDINARY_API_KEY`: `789451557362313`
-   - `CLOUDINARY_API_SECRET`: `Jn5ZxBfJp6pkOe7nzxCNtEOSaTk`
-   - `CLOUDINARY_URL`: `cloudinary://789451557362313:Jn5ZxBfJp6pkOe7nzxCNtEOSaTk@jzmuwtrf`
-   - `CLIENT_URL`: `https://drshubhamkeshri.vercel.app`
-   - `FRONTEND_URL`: `https://drshubhamkeshri.vercel.app`
-   - `CORS_ORIGIN`: `https://drshubhamkeshri.vercel.app,*`
-   - `ADMIN_PASSKEY`: `keshri2026`
+   - `CLOUDINARY_API_KEY`: `<cloudinary_api_key>`
+   - `CLOUDINARY_API_SECRET`: `<cloudinary_api_secret>`
+   - `CLOUDINARY_URL`: `cloudinary://<cloudinary_api_key>:<cloudinary_api_secret>@jzmuwtrf`
+   - `CLIENT_URL`: `https://www.shubhamkeshri.com`
+   - `FRONTEND_URL`: `https://www.shubhamkeshri.com`
+   - `CORS_ORIGIN`: `https://www.shubhamkeshri.com,*`
+   - `ADMIN_PASSKEY`: `<choose-a-strong-passkey>`
 6. Click **Deploy Web Service**.
 7. Copy your assigned Render URL (e.g. `https://dr-shubham-keshri-portfolio-backend.onrender.com`).
 
@@ -151,7 +151,7 @@ graph TD
 ## 🔑 Executive Passkey & Management
 
 - **Executive Desk URL**: `https://<your-domain>/admin` or `http://localhost:5000/admin`
-- **Passkey**: `keshri2026`
+- **Passkey**: `<choose-a-strong-passkey>`
 - **Capabilities**:
   - Live inquiry management (review, delete, export CSV)
   - Direct image upload into Cloudinary CDN

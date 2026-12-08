@@ -17,16 +17,16 @@ services:
       - key: CLOUDINARY_CLOUD_NAME
         value: jzmuwtrf
       - key: CLOUDINARY_API_KEY
-        value: "789451557362313"
+        sync: false
       - key: CLOUDINARY_API_SECRET
         sync: false
       - key: CLOUDINARY_URL
         sync: false
       - key: CLIENT_URL
-        value: https://drshubhamkeshri.vercel.app
+        value: https://www.shubhamkeshri.com
       - key: FRONTEND_URL
-        value: https://drshubhamkeshri.vercel.app
+        value: https://www.shubhamkeshri.com
       - key: CORS_ORIGIN
-        value: "https://drshubhamkeshri.vercel.app,*"
+        value: "https://www.shubhamkeshri.com,*"
       - key: ADMIN_PASSKEY
-        value: keshri2026
+        sync: false

@@ -20,6 +20,19 @@ function apiUrl(path) {
   return path;
 }
 
+// Attach the admin token to every API call; a rejected token logs out so the passkey screen shows again.
+const rawFetch = window.fetch.bind(window);
+window.fetch = async (url, opts = {}) => {
+  const token = localStorage.getItem('sk_admin_token');
+  if (token) opts = { ...opts, headers: { ...(opts.headers || {}), Authorization: `Bearer ${token}` } };
+  const res = await rawFetch(url, opts);
+  if (res.status === 401 && token) {
+    localStorage.removeItem('sk_admin_token');
+    window.location.reload();
+  }
+  return res;
+};
+
 let activeProfile = null;
 let allContacts = [];
 let allMedia = [];

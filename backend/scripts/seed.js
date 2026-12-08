@@ -10,8 +10,8 @@ const Profile = require('../models/Profile');
 // Configure Cloudinary
 cloudinary.config({
   cloud_name: process.env.CLOUDINARY_CLOUD_NAME || 'jzmuwtrf',
-  api_key: process.env.CLOUDINARY_API_KEY || '789451557362313',
-  api_secret: process.env.CLOUDINARY_API_SECRET || 'Jn5ZxBfJp6pkOe7nzxCNtEOSaTk',
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
   secure: true
 });
 
@@ -131,7 +131,7 @@ const curatedSeedItems = [
 ];
 
 const seedDatabaseAndCloudinary = async () => {
-  const mongoURI = process.env.MONGODB_URI || 'mongodb+srv://drshubhamkeshri_db_user:zLG1ROOXASUgglXT@cluster0.pwrupsh.mongodb.net/shubham_keshri_portfolio?retryWrites=true&w=majority&appName=Cluster0';
+  const mongoURI = process.env.MONGODB_URI;
   
   console.log('============================================================');
   console.log('🚀 SEEDING PROCESS INITIATED');
